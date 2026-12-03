@@ -34,6 +34,11 @@
       "fecha": "2026-11-26",
       "seguidores": 53,
       "publicaciones": 13
+    },
+    {
+      "fecha": "2026-12-03",
+      "seguidores": 53,
+      "publicaciones": 13
     }
   ],
   "semanas": {
@@ -99,7 +104,15 @@
       "cuentas_que_interactuaron": 0,
       "interacciones": 0,
       "toques_en_contacto": 0,
-      "medido": "2026-11-26T04:12:28.979Z"
+      "medido": "2026-12-03T21:37:10.302Z"
+    },
+    "2026-11-23": {
+      "alcance": 1,
+      "vistas": 40,
+      "cuentas_que_interactuaron": 0,
+      "interacciones": 0,
+      "toques_en_contacto": 0,
+      "medido": "2026-12-03T21:37:10.302Z"
     }
   },
   "publicaciones": {
